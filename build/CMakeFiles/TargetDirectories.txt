@@ -1,0 +1,6 @@
+/home/claude/trading_engine/build/CMakeFiles/engine_lib.dir
+/home/claude/trading_engine/build/CMakeFiles/trading_engine.dir
+/home/claude/trading_engine/build/CMakeFiles/run_tests.dir
+/home/claude/trading_engine/build/CMakeFiles/test.dir
+/home/claude/trading_engine/build/CMakeFiles/edit_cache.dir
+/home/claude/trading_engine/build/CMakeFiles/rebuild_cache.dir
